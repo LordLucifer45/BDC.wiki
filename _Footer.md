@@ -1,0 +1,1 @@
+2017(С)Hexotics Software Inc. All rights reserved
